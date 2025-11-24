@@ -1,0 +1,5 @@
+{
+  "name": "Gemini 3D Tee Designer",
+  "description": "A world-class 3D T-shirt configuration tool powered by Google Gemini 2.5 Flash for AI-generated textures and logos. Features real-time 3D rendering, color customization, and file uploads.",
+  "requestFramePermissions": []
+}
